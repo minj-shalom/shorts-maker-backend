@@ -1,0 +1,108 @@
+<html>
+  <head>
+    <meta charset='UTF-8' />
+    <meta name='viewport' content='width=device-width, initial-scale=1.0' />
+    <title>{{subject}}</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        background-color: #f4f4f4;
+        margin: 0;
+        padding: 0;
+      }
+      .container {
+        max-width: 600px;
+        margin: 20px auto;
+        background: #ffffff;
+        padding: 30px;
+        border-radius: 10px;
+        box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+        text-align: center;
+      }
+      .header {
+        position: relative;
+        background-color: #ef1a1c;
+        padding: 20px;
+        border-top-left-radius: 10px;
+        border-top-right-radius: 10px;
+      }
+      .header-container {
+        width: fit-content;
+        margin: 0 auto;
+        display: flex;
+        align-items: center;
+        font-size: 24px;
+        font-weight: bold;
+        color: #ffffff;
+      }
+      .logo {
+        width: auto;
+        height: 36px;
+        margin-right: 12px;
+      }
+      .header-title {
+        margin: 0;
+        font-size: 24px;
+        text-align: start;
+        word-break: keep-all;
+      }
+      .message {
+        font-size: 16px;
+        color: #333;
+        margin: 24px 0;
+        line-height: 1.5;
+        word-break: keep-all;
+      }
+      .cta-button {
+        padding: 12px 24px;
+        display: inline-block;
+        background-color: #ef1a1c;
+        border-radius: 8px;
+        font-size: 16px;
+        font-weight: bold;
+        color: #ffffff;
+        text-decoration: none;
+        transition: background 0.3s ease;
+        cursor: pointer;
+      }
+      .cta-button:hover {
+        background-color: #f65a5b;
+      }
+      .footer {
+        margin-top: 30px;
+        padding-top: 16px;
+        border-top: 1px solid #d9d9d9;
+      }
+      .footer > div {
+        font-size: 12px;
+        color: #8c8c8c;
+      }
+      .footer > div:first-child {
+        margin-bottom: 4px;
+        font-size: 14px;
+        color: #8c8c8c;
+      }
+    </style>
+  </head>
+  <body>
+    <div class='container'>
+      <div class='header'>
+        <div class='header-container'>
+          <img src='cid:logo' alt='logo' class='logo' />
+          <p class='header-title'>{{subject}}</p>
+        </div>
+      </div>
+      <div class='message'>
+        안녕하세요,
+        <strong>{{userName}}</strong>님!<br />
+        회원가입을 완료하려면 아래 버튼을 클릭해주세요.
+      </div>
+      <a href='{{ctaLink}}' class='cta-button' target='_blank'>회원가입 완료하기</a>
+      <div class='footer'>
+        <div>이 메일은 자동 발송된 메일입니다.</div>
+        <div>Copyright ⓒ Shorts Maker.</div>
+        <div>All Rights Reserved.</div>
+      </div>
+    </div>
+  </body>
+</html>

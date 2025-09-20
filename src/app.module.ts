@@ -1,10 +1,8 @@
 import { Module } from '@nestjs/common';
-import { AppController } from './app.controller';
-import { AppService } from './app.service';
+import { DomainModules, GlobalExceptionFilter } from 'src';
 
 @Module({
-  imports: [],
-  controllers: [AppController],
-  providers: [AppService],
+  imports: [...DomainModules],
+  providers: [...GlobalExceptionFilter],
 })
 export class AppModule {}
